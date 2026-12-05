@@ -1,0 +1,84 @@
+{
+  "region": "us-east-1",
+  "created_at": "2026-12-04",
+  "plan_note": "Organization is on the Laravel Cloud Starter plan (Flex sizes only), so instances, MySQL and Valkey are Flex sizes, not the Pro sizes in PLAN.md.",
+  "targets": {
+    "php-fpm": {
+      "base_url": "https://bench-php-php-fpm-aqtuoo.laravel.cloud",
+      "application": "bench-php",
+      "application_id": "app-a361c61c-f95d-4e42-ae10-b70a0776d83e",
+      "environment_id": "env-a361c61f-54c6-479b-81c2-e62998a18537",
+      "instance_id": "inst-a361c61f-6178-4a66-b38a-763b7e5b080b",
+      "background_process_id": "process-a361c70d-1109-4ece-8cc0-d2aeb60dec56",
+      "runtime": "PHP 8.5, PHP-FPM (Octane off)"
+    },
+    "php-octane": {
+      "base_url": "https://bench-php-php-octane-sffkke.laravel.cloud",
+      "application": "bench-php",
+      "application_id": "app-a361c61c-f95d-4e42-ae10-b70a0776d83e",
+      "environment_id": "env-a361c695-6ecd-4de2-ab4d-7b5d3f721bb0",
+      "instance_id": "inst-a361c695-772b-4e05-a883-76f32585efff",
+      "background_process_id": "process-a361c70f-40b1-4bb4-9bc1-bde60de5bf2e",
+      "runtime": "PHP 8.5, Octane on (FrankenPHP)"
+    },
+    "go": {
+      "base_url": "https://bench-go-go-sbvgqv.laravel.cloud",
+      "application": "bench-go",
+      "application_id": "app-a361c625-1b6c-4de6-a470-c824e68e2bae",
+      "environment_id": "env-a361c627-5445-4093-ab7a-f8e34253dc75",
+      "instance_id": "inst-a361c627-ca83-4d2d-9e69-07e43d62c94d",
+      "background_process_id": "process-a361c710-556e-4128-a566-0569b1bfd85f",
+      "runtime": "Laravel for Go v0.2.0, compiled binary"
+    }
+  },
+  "instance": {
+    "size": "flex-2gb",
+    "replicas": 1,
+    "scaling_type": "none",
+    "hibernation": false,
+    "push_to_deploy": false,
+    "edge_cache_strategy": "bypass",
+    "firewall_browser_integrity_check": false,
+    "firewall_rate_limit": null,
+    "deploy_command": null,
+    "queue_worker": "background process, 1 process on the app instance"
+  },
+  "database": {
+    "cluster_id": "db-a361c469-9d29-485c-8507-c073b73dff7f",
+    "name": "bench-mysql",
+    "type": "laravel_mysql",
+    "engine_version": "8.4",
+    "size": "mysql-flex-2gb",
+    "storage_gb": 10,
+    "scale_to_zero": false,
+    "scheduled_snapshots": false,
+    "retention_days": 1,
+    "is_public": true,
+    "public_host": "db-a361c469-9d29-485c-8507-c073b73dff7f.us-east-1.public.db.laravel.cloud",
+    "private_host": "db-a361c469-9d29-485c-8507-c073b73dff7f.us-east-1.db.laravel.cloud",
+    "port": 3306,
+    "app_connection_tls": false,
+    "schemas": {
+      "bench_naive": "db-schema-a361c688-451b-441f-b0d7-4cae560d490f",
+      "bench_optimized": "db-schema-a361c68a-9e50-468e-8054-210516f38387"
+    },
+    "seed": {"scale": 0.25, "users": 25000, "posts": 250000, "comments": 1250000, "size_mb": {"bench_naive": 931, "bench_optimized": 978}}
+  },
+  "cache": {
+    "cache_id": "cache-a361c497-41c9-4aca-8b4e-07a6a580847b",
+    "name": "bench-valkey",
+    "type": "laravel_valkey",
+    "size": "valkey-flex-250mb",
+    "is_public": false,
+    "private_host": "cache-a361c497-41c9-4aca-8b4e-07a6a580847b.us-east-1.caches.laravel.cloud",
+    "port": 6379,
+    "tls": true
+  },
+  "smoke_test_2026-12-04": {
+    "from": "OVH 15.204.239.13",
+    "all_urls_200": true,
+    "json_identical_across_targets": true,
+    "queue_worker_increments_view_count": true,
+    "up_median_ms_20_sequential_new_connection": {"php-fpm": 65.7, "php-octane": 103.8, "go": 43.0}
+  }
+}

@@ -1,0 +1,13 @@
+{"rows": [
+  {"label": "PHP", "tag": "naive", "sub": "Octane",
+   "cells": [807, {"v": "fail", "note": "13% errors, p95 hit 10 s"}, {"v": "fail", "note": "100% timeouts"}, {"v": "fail", "note": "skipped: failed at 100"}]},
+  {"label": "Go", "tag": "naive", "sub": "compiled",
+   "cells": [253, 3319, {"v": 8998, "note": "3% errors"}, {"v": "fail", "note": "99% timeouts"}]},
+  {"label": "PHP", "tag": "optimized", "sub": "Octane",
+   "cells": [148, 805, 2955, {"v": 4211, "note": "0 errors"}]},
+  {"label": "Go", "tag": "optimized", "sub": "compiled",
+   "cells": [126, 161, 149, {"v": 192, "note": "0 errors"}]}
+ ],
+ "rates": [10, 50, 100, 250],
+ "mistakes": 6,
+ "note": "Optimized PHP served <b>250 req/s with 0 errors.</b><br>Naive Go fell over. Fix the code first."}

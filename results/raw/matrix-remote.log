@@ -1,0 +1,31 @@
+[18:11:31] --- remote runner start
+[18:12:36] run  go-naive-100
+[18:15:17]      go-naive-100 ok rps=96.4 err=6.0% p50=162 p95=10000 p99=10001 dropped=0
+[18:16:22] run  go-naive-250
+[18:16:59]      go-naive-250 FAIL rps=9.4 err=99.5% p50=661 p95=3457 p99=3678 dropped=0
+[18:18:04] run  php-fpm-cached-100
+[18:20:45]      php-fpm-cached-100 ok rps=98.2 err=0.7% p50=53 p95=3623 p99=8777 dropped=0
+[18:21:50] run  php-fpm-cached-250
+[18:22:24]      php-fpm-cached-250 FAIL rps=0.7 err=100.0% p50=101 p95=252 p99=282 dropped=0
+[18:23:29] run  php-octane-naive-10
+[18:24:53]      php-octane-naive-10 FAIL rps=2.4 err=20.5% p50=8558 p95=10000 p99=10001 dropped=0
+[18:24:53] skip php-octane-naive-50 (previous step failed)
+[18:24:53] skip php-octane-naive-100 (previous step failed)
+[18:24:53] skip php-octane-naive-250 (previous step failed)
+[18:25:58] run  php-octane-cached-10
+[18:28:39]      php-octane-cached-10 ok rps=10.0 err=0.0% p50=55 p95=148 p99=225 dropped=0
+[18:29:44] run  php-octane-cached-50
+[18:32:19]      php-octane-cached-50 ok rps=50.0 err=0.0% p50=41 p95=805 p99=1299 dropped=0
+[18:33:24] run  php-octane-cached-100
+[18:35:55]      php-octane-cached-100 ok rps=98.6 err=0.0% p50=38 p95=2955 p99=4298 dropped=0
+[18:37:00] run  php-octane-cached-250
+[18:39:32]      php-octane-cached-250 ok rps=243.6 err=0.0% p50=48 p95=4211 p99=5092 dropped=0
+[18:40:37] run  go-cached-10
+[18:43:08]      go-cached-10 ok rps=10.0 err=0.0% p50=41 p95=126 p99=164 dropped=0
+[18:44:13] run  go-cached-50
+[18:46:43]      go-cached-50 ok rps=50.0 err=0.0% p50=37 p95=161 p99=561 dropped=0
+[18:47:48] run  go-cached-100
+[18:50:19]      go-cached-100 ok rps=100.0 err=0.0% p50=34 p95=149 p99=411 dropped=0
+[18:51:24] run  go-cached-250
+[18:53:56]      go-cached-250 ok rps=250.0 err=0.0% p50=32 p95=192 p99=643 dropped=0
+[18:53:56] matrix done

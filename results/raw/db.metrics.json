@@ -1,0 +1,15 @@
+
+In GuzzleSender.php line 120:
+                                                                               
+  cURL error 6: Could not resolve host: cloud.laravel.com (see https://curl.s  
+  e/libcurl/c/libcurl-errors.html) for https://cloud.laravel.com/api/database  
+  s/clusters?include=databases&page=1                                          
+                                                                               
+
+In CurlFactory.php line 1140:
+                                                                               
+  cURL error 6: Could not resolve host: cloud.laravel.com (see https://curl.s  
+  e/libcurl/c/libcurl-errors.html) for https://cloud.laravel.com/api/database  
+  s/clusters?include=databases&page=1                                          
+                                                                               
+

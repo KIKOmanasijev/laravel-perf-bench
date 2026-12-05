@@ -1,0 +1,218 @@
+{
+  "php-fpm": {
+    "naive": {
+      "10": {
+        "status": "ok",
+        "rps": 10.0,
+        "error_pct": 0,
+        "p50": 161,
+        "p95": 1726,
+        "p99": 2725,
+        "dropped": 0
+      },
+      "50": {
+        "status": "failed",
+        "rps": 17.7,
+        "error_pct": 21.14,
+        "p50": 6609,
+        "p95": 10000,
+        "p99": 10001,
+        "dropped": 0
+      },
+      "100": {
+        "status": "skipped"
+      },
+      "250": {
+        "status": "skipped"
+      }
+    },
+    "optimized": {
+      "10": {
+        "status": "ok",
+        "rps": 10.0,
+        "error_pct": 0,
+        "p50": 65,
+        "p95": 179,
+        "p99": 255,
+        "dropped": 0
+      },
+      "50": {
+        "status": "ok",
+        "rps": 49.9,
+        "error_pct": 0,
+        "p50": 50,
+        "p95": 1042,
+        "p99": 2330,
+        "dropped": 0
+      },
+      "100": {
+        "status": "ok",
+        "rps": 98.2,
+        "error_pct": 0.73,
+        "p50": 53,
+        "p95": 3623,
+        "p99": 8777,
+        "dropped": 0
+      },
+      "250": {
+        "status": "failed",
+        "rps": 0.7,
+        "error_pct": 100,
+        "p50": 101,
+        "p95": 252,
+        "p99": 282,
+        "dropped": 0
+      }
+    }
+  },
+  "php-octane": {
+    "naive": {
+      "10": {
+        "status": "ok",
+        "rps": 10.0,
+        "error_pct": 0,
+        "p50": 131,
+        "p95": 807,
+        "p99": 1506,
+        "dropped": 0
+      },
+      "50": {
+        "status": "ok",
+        "rps": 47.0,
+        "error_pct": 12.57,
+        "p50": 4635,
+        "p95": 10000,
+        "p99": 10001,
+        "dropped": 0
+      },
+      "100": {
+        "status": "failed",
+        "rps": 1.5,
+        "error_pct": 100,
+        "p50": 9987,
+        "p95": 9990,
+        "p99": 9991,
+        "dropped": 0
+      },
+      "250": {
+        "status": "skipped"
+      }
+    },
+    "optimized": {
+      "10": {
+        "status": "ok",
+        "rps": 10.0,
+        "error_pct": 0,
+        "p50": 55,
+        "p95": 148,
+        "p99": 225,
+        "dropped": 0
+      },
+      "50": {
+        "status": "ok",
+        "rps": 50.0,
+        "error_pct": 0,
+        "p50": 41,
+        "p95": 805,
+        "p99": 1299,
+        "dropped": 0
+      },
+      "100": {
+        "status": "ok",
+        "rps": 98.6,
+        "error_pct": 0,
+        "p50": 38,
+        "p95": 2955,
+        "p99": 4298,
+        "dropped": 0
+      },
+      "250": {
+        "status": "ok",
+        "rps": 243.6,
+        "error_pct": 0,
+        "p50": 48,
+        "p95": 4211,
+        "p99": 5092,
+        "dropped": 0
+      }
+    }
+  },
+  "go": {
+    "naive": {
+      "10": {
+        "status": "ok",
+        "rps": 10.0,
+        "error_pct": 0,
+        "p50": 93,
+        "p95": 253,
+        "p99": 665,
+        "dropped": 0
+      },
+      "50": {
+        "status": "ok",
+        "rps": 49.1,
+        "error_pct": 0,
+        "p50": 102,
+        "p95": 3319,
+        "p99": 5551,
+        "dropped": 0
+      },
+      "100": {
+        "status": "ok",
+        "rps": 95.5,
+        "error_pct": 3.24,
+        "p50": 109,
+        "p95": 8998,
+        "p99": 10000,
+        "dropped": 0
+      },
+      "250": {
+        "status": "failed",
+        "rps": 1.2,
+        "error_pct": 99.3,
+        "p50": 30,
+        "p95": 104,
+        "p99": 154,
+        "dropped": 0
+      }
+    },
+    "optimized": {
+      "10": {
+        "status": "ok",
+        "rps": 10,
+        "error_pct": 0,
+        "p50": 41,
+        "p95": 126,
+        "p99": 164,
+        "dropped": 0
+      },
+      "50": {
+        "status": "ok",
+        "rps": 50.0,
+        "error_pct": 0,
+        "p50": 37,
+        "p95": 161,
+        "p99": 561,
+        "dropped": 0
+      },
+      "100": {
+        "status": "ok",
+        "rps": 100,
+        "error_pct": 0,
+        "p50": 34,
+        "p95": 149,
+        "p99": 411,
+        "dropped": 0
+      },
+      "250": {
+        "status": "ok",
+        "rps": 250.0,
+        "error_pct": 0,
+        "p50": 32,
+        "p95": 192,
+        "p99": 643,
+        "dropped": 0
+      }
+    }
+  }
+}

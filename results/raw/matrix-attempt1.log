@@ -1,0 +1,5 @@
+[17:06:58] run  php-fpm-naive-10
+[17:08:25]      php-fpm-naive-10   File "<string>", line 5
+    l=d["latency_ms"]; print(("FAIL" if bad else "ok"), f"rps={d[\"achieved_rps\"]:.1f} err={100*(d[\"error_rate\"] or 0):.1f}% p50={l[\"p50\"]:.0f} p95={l[\"p95\"]:.0f} p99={l[\"p99\"]:.0f} dropped={d[\"dropped_iterations\"]}")
+                                                                  ^
+SyntaxError: unexpected character after line continuation character
